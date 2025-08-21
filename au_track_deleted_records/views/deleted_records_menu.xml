@@ -1,0 +1,21 @@
+<odoo>
+    <!-- Main Menu -->
+    <menuitem id="menu_deleted_records_log"
+              name="Deleted Records Log"
+              parent="base.menu_administration"
+              groups="au_track_deleted_records.group_deleted_records_manager"/>
+
+    <!-- Submenu 1: List of logs -->
+    <menuitem id="menu_deleted_records_list"
+              name="Logs"
+              parent="menu_deleted_records_log"
+              action="action_deleted_log"
+              groups="au_track_deleted_records.group_deleted_records_manager"/>
+
+    <!-- Submenu 2: Open Delete Logs Wizard -->
+    <menuitem id="menu_delete_logs_wizard"
+              name="Delete Old Logs"
+              parent="menu_deleted_records_log"
+              action="action_delete_old_logs_wizard"
+              groups="au_track_deleted_records.group_deleted_records_manager"/>
+</odoo>

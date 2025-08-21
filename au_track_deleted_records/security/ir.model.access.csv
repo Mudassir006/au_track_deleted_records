@@ -1,0 +1,4 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_deleted_records_log,access_deleted_records_log,model_deleted_records_log,group_deleted_records_manager,1,1,1,1
+access_delete_log_wizard,access_delete_log_wizard,model_delete_log_wizard,group_deleted_records_manager,1,1,1,1
+

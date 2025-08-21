@@ -1,0 +1,21 @@
+<odoo>
+    <record id="view_delete_log_wizard_form" model="ir.ui.view">
+        <field name="name">delete.log.wizard.form</field>
+        <field name="model">delete.log.wizard</field>
+        <field name="arch" type="xml">
+            <form string="Delete Logs">
+                <group>
+                    <field name="delete_until"/>
+                </group>
+                <footer>
+                    <button name="%(action_delete_logs)d"
+                            type="action"
+                            string="Delete Old Logs"
+                            class="oe_highlight"
+                            groups="au_track_deleted_records.group_deleted_records_manager"/>
+                    <button string="Cancel" class="btn-secondary" special="cancel"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+</odoo>

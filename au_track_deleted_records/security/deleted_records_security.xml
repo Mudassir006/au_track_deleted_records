@@ -1,0 +1,10 @@
+<odoo>
+    <record id="group_deleted_records_manager" model="res.groups">
+        <field name="name">Deleted Records Manager</field>
+        <field name="category_id" ref="base.module_category_administration"/>
+    </record>
+    <record id="group_deleted_records_manager" model="res.groups">
+        <field name="name">Deleted Records Manager</field>
+        <field name="category_id" ref="base.module_category_hidden"/>
+    </record>
+</odoo>

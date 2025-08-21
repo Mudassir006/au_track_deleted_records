@@ -1,0 +1,45 @@
+<odoo>
+
+
+    <!-- Tree View -->
+    <record id="view_deleted_log_tree" model="ir.ui.view">
+        <field name="name">deleted.records.log.tree</field>
+        <field name="model">deleted.records.log</field>
+        <field name="arch" type="xml">
+            <tree>
+                <field name="deleted_on"/>
+                <field name="name"/>
+                <field name="model_name"/>
+                <field name="record_id"/>
+                <field name="deleted_by"/>
+            </tree>
+        </field>
+    </record>
+
+    <!-- Form View -->
+    <record id="view_deleted_log_form" model="ir.ui.view">
+        <field name="name">deleted.records.log.form</field>
+        <field name="model">deleted.records.log</field>
+        <field name="arch" type="xml">
+            <form>
+                <group>
+                    <field name="deleted_on"/>
+                    <field name="deleted_by"/>
+                    <field name="model_name"/>
+                    <field name="record_id"/>
+                </group>
+                <group>
+                    <field name="name"/>
+                    <field name="data_snapshot"/>
+                    <field name="screenshot" widget="image"/>
+                </group>
+            </form>
+        </field>
+    </record>
+
+
+
+
+    <!-- Menu Item -->
+
+</odoo>

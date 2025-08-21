@@ -1,0 +1,14 @@
+<odoo>
+    <record id="action_deleted_log" model="ir.actions.act_window">
+        <field name="name">Deleted Records</field>
+        <field name="res_model">deleted.records.log</field>
+        <field name="view_mode">tree,form</field>
+    </record>
+    <record id="action_delete_old_logs_wizard" model="ir.actions.act_window">
+        <field name="name">Delete Old Logs</field>
+        <field name="res_model">delete.log.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+        <field name="groups_id" eval="[(6,0,[ref('au_track_deleted_records.group_deleted_records_manager')])]"/>
+    </record>
+</odoo>
