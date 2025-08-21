@@ -13,7 +13,8 @@ EXCLUDED_MODELS = [
     'bus.bus',  # Internal notification bus
     'mail.message',  # Mail messages (too many rows)
     'mail.followers',
-    'ir.actions.server',  # Auto-generated followers
+    'ir.actions.server',
+    'delete.log.wizard',
 
     # Accounting-related logs (lines only, parents already logged)
     'account.move.line',  # Child lines of invoices/journals
