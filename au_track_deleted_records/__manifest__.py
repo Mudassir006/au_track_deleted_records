@@ -53,7 +53,7 @@ sudo pip3 install pyscreenshot
         # 6. Server actions or automation last
         # 'data/delete_log_server_action.xml',
     ],
-    'images': ['static/description/logo.png'],
+    'images': ['static/description/icon.png'],
     'installable': True,
     'application': False,
     'auto_install': False,
